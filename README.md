@@ -1,31 +1,68 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Responsive Login Form HTML CSS | CodingNepal</title>
-  <link rel="stylesheet" href="css/style.css" />
-  <!-- Font Awesome CDN link for icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
-</head>
-<body>
-  <div class="wrapper">
-    <div class="title"><span>Formulario de login</span></div>
-    <form action="#">
-      <div class="row">
-        <i class="fas fa-user"></i>
-        <input type="text" placeholder="Digite seu email:" required />
-      </div>
-      <div class="row">
-        <i class="fas fa-lock"></i>
-        <input type="password" placeholder="Digite sua senha:" required />
-      </div>
-      <div class="pass"><a href="#">Esqueceu a senha?</a></div>
-      <div class="row button">
-        <input type="submit" value="Login" />
-      </div>
-      <div class="signup-link">ainda não é cadastrado? <a href="#">Cadastre-se Agora</a></div>
-    </form>
-  </div>
-</body>
-</html>
+# Responsive Login Form
+
+Projeto desenvolvido com HTML e CSS que apresenta uma tela de login moderna e responsiva. A interface utiliza ícones do Font Awesome integrados aos campos de entrada para proporcionar uma experiência mais intuitiva ao usuário.
+
+## 🚀 Tecnologias Utilizadas
+
+- HTML5
+- CSS3
+- Font Awesome
+
+## ✨ Funcionalidades
+
+- Campo de usuário/e-mail
+- Campo de senha
+- Ícones integrados aos inputs
+- Recuperação de senha
+- Link para cadastro
+- Design responsivo
+- Interface moderna
+- Sem JavaScript
+
+## 📂 Estrutura do Projeto
+
+```bash
+Responsive-Login-Form/
+│
+├── index.html
+│
+├── css/
+│   └── style.css
+│
+└── README.md
+```
+
+## 🎯 Como Executar
+
+1. Clone ou baixe o projeto.
+2. Abra a pasta do projeto.
+3. Execute o arquivo `index.html` no navegador.
+
+## 📚 Conceitos Praticados
+
+- Formulários HTML
+- Inputs Personalizados
+- Font Awesome
+- Responsividade
+- Flexbox
+- UX/UI
+- Layout Moderno
+- Componentização
+
+## 💡 Objetivo
+
+Praticar a construção de telas de autenticação utilizadas em sistemas web, explorando técnicas modernas de design e organização visual.
+
+## 🎨 Componentes
+
+- Título do Formulário
+- Campo de Usuário
+- Campo de Senha
+- Ícones de Interface
+- Recuperação de Senha
+- Botão Login
+- Cadastro de Usuário
+
+## 👨‍💻 Autor
+
+Desenvolvido por Guilherme Domingues.
